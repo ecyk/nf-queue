@@ -1,0 +1,13 @@
+[package]
+name = "nf-queue"
+version = "0.1.0"
+authors = ["Enes Yerlikaya <enescanyerlikaya@gmail.com>"]
+edition = "2024"
+description = "A thin wrapper around libmnl for netfilter queue"
+readme = "README.md"
+repository = "https://github.com/ecyk/nf-queue"
+license = "MIT"
+keywords = ["netfilter", "nfqueue", "libmnl", "netlink", "packet"]
+categories = ["network-programming", "api-bindings"]
+
+[dependencies]
